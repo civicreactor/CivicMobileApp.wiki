@@ -20,7 +20,7 @@
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
 </tr>
 <tr>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>
+<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Civic Reactor</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
