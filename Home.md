@@ -23,7 +23,7 @@
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Civic Reactor</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
+<td><a class="internal present" href="/civicreactor/CivicMobileApp/wiki/RelTechDocs">Technical Documentation</a></td>
 </tr>
 <tr>
 <td>Introducing CivicReactor - why we built it and what it does</td>
