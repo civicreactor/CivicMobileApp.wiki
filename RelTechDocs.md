@@ -1,39 +1,25 @@
-**D3** (**Data-Driven Documents** or **D3.js**) is a JavaScript library for visualizing data using web standards. D3 helps you bring data to life using SVG, Canvas and HTML. D3 combines powerful visualization and interaction techniques with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers and the freedom to design the right visual interface for your data.     
+**Civic Reactor App** is a combination of 
+
+## Architecture      
 
 ## Resources
 
-* [Introduction](https://d3js.org/#introduction)
+* [Introduction](https://github.com/civicreactor/CivicMobileApp/wiki/introduction)
 * [Data Models](https://github.com/civicreactor/CivicMobileApp/wiki/DataModels)
 * [API Reference](https://github.com/civicreactor/CivicMobileApp/wiki/api)
 * [Recommendation Engine Reference](https://github.com/civicreactor/CivicMobileApp/wiki/Recommendation-Engine)
 * [Ionic App Reference](https://github.com/civicreactor/CivicMobileApp/wiki/ionic)
 * [Release Notes](/Recommendation-Engine)
 * [Gallery](Gallery)
-* [Examples](http://bl.ocks.org/mbostock)
 * [Tutorials](Tutorials)
 
-
 ## Installing
+### Backend
 
-If you use NPM, `npm install d3`. Otherwise, download the [latest release](https://unpkg.com/d3/build/). The released bundle supports AMD, CommonJS, and vanilla environments. Create a [custom bundle using Rollup](http://bl.ocks.org/mbostock/bb09af4c39c79cffcde4) or your preferred bundler. You can also load directly from [d3js.org](https://d3js.org):
+### FrontEnd
+#### Mobile
 
-```html
-<script src="https://d3js.org/d3.v4.js"></script>
-```
-
-For the minified version:
-
-```html
-<script src="https://d3js.org/d3.v4.min.js"></script>
-```
-
-You can also use the standalone D3 microlibraries. For example, [d3-selection](https://github.com/d3/d3-selection):
-
-```html
-<script src="https://d3js.org/d3-selection.v1.min.js"></script>
-```
-
-If you prefer to pin to a specific release, try [CDNJS](https://cdnjs.com/libraries/d3) or [unpkg](https://unpkg.com/d3/).
+#### Web
 
 ## Supported Environments
 
