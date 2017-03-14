@@ -3,7 +3,7 @@
 ## Resources
 
 * [Introduction](https://d3js.org/#introduction)
-* [Data Models](https://d3js.org/#introduction)
+* [Data Models](https://github.com/civicreactor/CivicMobileApp/wiki/DataModels)
 * [API Reference](/d3/d3/blob/master/API.md)
 * [Recommendation Engine Reference](/d3/d3/blob/master/API.md)
 * [Ionic App Reference](/d3/d3/blob/master/API.md)
