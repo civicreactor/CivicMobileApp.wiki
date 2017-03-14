@@ -20,9 +20,9 @@
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
 </tr>
 <tr>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Civic Reactor</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
+<td><a class="internal present" href="/civicreactor/CivicMobileApp/wiki/CivicReactor">About Civic Reactor</a></td>
+<td><a class="internal present" href="/civicreactor/CivicMobileApp/wiki/project-and-community">Project &amp; Community</a></td>
+<td><a class="internal present" href="civicreactor/CivicMobileApp/wiki/UserGuide">User Guide</a></td>
 <td><a class="internal present" href="/civicreactor/CivicMobileApp/wiki/RelTechDocs">Technical Documentation</a></td>
 </tr>
 <tr>
