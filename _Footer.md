@@ -1,1 +1,1 @@
-[Introduction](https://github.com/civicreactor/CivicMobileApp/wiki/introduction) / [Civic Reactor](https://github.com/civicreactor/CivicMobileApp/wiki/CivicReactor)  / [Tech Docs](https://github.com/civicreactor/CivicMobileApp/wiki/RelTechDocs)
+[Introduction](https://github.com/civicreactor/CivicMobileApp/wiki/introduction) / [Civic Reactor](https://github.com/civicreactor/CivicMobileApp/wiki/CivicReactor)  / [Tech Docs](https://github.com/civicreactor/CivicMobileApp/wiki/RelTechDocs) / [User Guide](https://github.com/civicreactor/CivicMobileApp/wiki/UserGuide)
