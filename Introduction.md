@@ -8,9 +8,9 @@
 <tr>
 <th>About Civic Reactor</th>
 <th>Project &amp; Community</th>
-<th>Setup Guide</th>
-<th>Related Technical Documentation</th>
-</tr>
+<th>User Guide</th>
+<th>Technical Documentation</th>
+</tr>  
 </thead>
 <tbody>
 <tr>
