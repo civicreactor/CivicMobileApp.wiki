@@ -4,9 +4,8 @@
 
 * [Introduction](https://d3js.org/#introduction)
 * [API Reference](/d3/d3/blob/master/API.md)
-* [Recommendation Reference](/d3/d3/blob/master/API.md)
+* [Recommendation Engine Reference](/d3/d3/blob/master/API.md)
 * [Ionic App Reference](/d3/d3/blob/master/API.md)
-
 * [Release Notes](/d3/d3/blob/master/CHANGES.md)
 * [Gallery](Gallery)
 * [Examples](http://bl.ocks.org/mbostock)
